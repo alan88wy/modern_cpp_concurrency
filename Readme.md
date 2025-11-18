@@ -1,1 +1,1 @@
-# Modern C++ Concurreny
+# Modern C++ Concurrency Exercise
